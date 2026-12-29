@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:02,580
+Bank Nifty paanch sau bayalis point gira. Hari
+
+2
+00:00:02,580 --> 00:00:04,960
+candle, upar ya neeche? Ye
+
+3
+00:00:04,960 --> 00:00:06,320
+example chart hai, paanch second mein chuno.
+
+4
+00:00:06,740 --> 00:00:10,440
+Paanch, chaar, teen, do, ek. Sirf rang dekhkar
+
+5
+00:00:10,440 --> 00:00:12,220
+upar bola? Jaldi kar di.
+
+6
+00:00:12,220 --> 00:00:14,700
+Abhi save kar lo, chart kholte waqt kaam aayega.
+
+7
+00:00:15,720 --> 00:00:16,320
+Seedhiyon se girti gend
+
+8
+00:00:16,320 --> 00:00:18,540
+bhi uchhalti hai. Par kya wo upar chadh rahi hoti hai?
+
+9
+00:00:19,320 --> 00:00:20,960
+Pehle dekho, candle neeche ke
+
+10
+00:00:20,960 --> 00:00:23,100
+farsh par bani hai? Phir, agli candle uski
+
+11
+00:00:23,100 --> 00:00:25,400
+chhat ke upar band hui? Hamare example mein,
+
+12
+00:00:25,560 --> 00:00:27,740
+agli candle neeche toot gayi. Par har baar aisa
+
+13
+00:00:27,740 --> 00:00:28,420
+bhi nahi hota. Aaj ke
+
+14
+00:00:28,420 --> 00:00:29,680
+utaar-chadhaav ki ek wajah
+
+15
+00:00:29,680 --> 00:00:31,820
+expiry bhi thi. To pushti se pehle
+
+16
+00:00:31,820 --> 00:00:33,420
+jawaab hai, abhi pata nahi.
+
+17
+00:00:33,420 --> 00:00:34,900
+Sach batao, tumne kya chuna tha?
+
+18
+00:00:34,900 --> 00:00:36,760
+Upar ya neeche?
