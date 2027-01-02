@@ -1,111 +1,119 @@
 1
-00:00:00,000 --> 00:00:01,980
-Stop! 5 checks bina Order Block
+00:00:00,000 --> 00:00:02,860
+Stop loss bachao... 5 second, buy
 
 2
-00:00:01,980 --> 00:00:03,940
-entry mat lo. Warna SL udega.
+00:00:02,860 --> 00:00:09,440
+ya sell? 5, 4, 3, 2, 1. Lock kiya? Ab
 
 3
-00:00:03,940 --> 00:00:06,640
-Check 1, structure. Uptrend mein
+00:00:09,440 --> 00:00:11,760
+asli cheez dekho. Upar har high,
 
 4
-00:00:06,640 --> 00:00:08,000
-sirf bullish order block,
+00:00:11,760 --> 00:00:12,540
+pichhle high se upar.
 
 5
-00:00:08,000 --> 00:00:09,580
-downtrend mein sirf bearish.
+00:00:12,540 --> 00:00:14,580
+Neeche har low, pichhle low se
 
 6
-00:00:09,580 --> 00:00:12,180
-Check 2, candle. Tez rally se
+00:00:14,580 --> 00:00:16,920
+neeche. Price dono taraf
 
 7
-00:00:12,180 --> 00:00:14,240
-pehle last red candle...
+00:00:16,920 --> 00:00:18,380
+expand ho raha hai. Ab 2
 
 8
-00:00:14,480 --> 00:00:15,900
-bullish Order Block. Tez fall se
+00:00:18,380 --> 00:00:21,120
+highs aur 2 lows jodo. Congratulations...
 
 9
-00:00:15,900 --> 00:00:17,700
-pehle last green candle...
+00:00:21,580 --> 00:00:23,000
+ye hai Broadening Formation,
 
 10
-00:00:18,100 --> 00:00:19,900
-bearish Order Block. Check 3,
+00:00:23,260 --> 00:00:25,320
+yaani Megaphone! Lekin asli
 
 11
-00:00:20,300 --> 00:00:22,420
-imbalance. Candle 1 aur 3 ki
+00:00:25,320 --> 00:00:27,140
+game ab shuru hota hai. Price
 
 12
-00:00:22,420 --> 00:00:23,960
-wicks overlap nahi? Beech mein gap.
+00:00:27,140 --> 00:00:28,820
+3rd high banata hai... tum jhat se buy!
 
 13
-00:00:23,960 --> 00:00:24,420
-Order Block ke turant baad
+00:00:28,820 --> 00:00:30,120
+Phir achanak reversal,
 
 14
-00:00:24,420 --> 00:00:26,480
-gap? Strong confirmation.
+00:00:30,120 --> 00:00:31,860
+poori rally wapas. Seedha
 
 15
-00:00:26,480 --> 00:00:28,920
-Check 4, location. Bullish Order
+00:00:31,860 --> 00:00:32,920
+lower trend line...
 
 16
-00:00:28,920 --> 00:00:30,300
-Block support pe, bearish Order
+00:00:32,920 --> 00:00:34,740
+stop loss udd gaya. Beech ki
 
 17
-00:00:30,860 --> 00:00:32,360
-Block resistance pe.
+00:00:34,740 --> 00:00:35,940
+movement aksar noise hai. Sirf
 
 18
-00:00:32,680 --> 00:00:33,960
-Check 5 sabse important!
+00:00:35,940 --> 00:00:38,180
+2 edges par hi focus karo. Toh
 
 19
-00:00:34,280 --> 00:00:36,060
-Sirf touch pe entry nahi.
+00:00:38,180 --> 00:00:40,180
+buy entry kahan? Lower line par.
 
 20
-00:00:36,060 --> 00:00:37,640
-Price ko Order Block tap karne do...
+00:00:40,180 --> 00:00:41,840
+Bullish reaction ka wait karo, phir hi
 
 21
-00:00:37,640 --> 00:00:39,740
-Rejection candle close hone do,
+00:00:41,840 --> 00:00:43,400
+buy. Stop loss recent
 
 22
-00:00:39,740 --> 00:00:41,340
-aur neeche volume spike dekho.
+00:00:43,400 --> 00:00:45,920
+swing low ke neeche. Target, upper extended
 
 23
-00:00:41,340 --> 00:00:42,360
-Tab entry, SL Order Block ke bahar.
+00:00:45,920 --> 00:00:47,820
+trend line. Line ke neeche candle
 
 24
-00:00:43,280 --> 00:00:45,320
-Yaad rakho, koi setup 100%
+00:00:47,820 --> 00:00:49,500
+close? Buy cancel. Ab reaction
 
 25
-00:00:45,320 --> 00:00:46,400
-nahi hota. Checklist PDF chahiye?
+00:00:49,500 --> 00:00:51,940
+dekho... buyers aaye, price
 
 26
-00:00:46,400 --> 00:00:49,160
-Pehle follow karo, phir 'OB'
+00:00:51,940 --> 00:00:54,360
+upar, target hit! Par 100 percent kuch nahi,
 
 27
-00:00:49,160 --> 00:00:50,520
-comment karo... warna DM nahi
+00:00:54,740 --> 00:00:56,440
+risk pehle fix karo. Poori
 
 28
-00:00:50,520 --> 00:00:51,560
-aayega. Agli entry se pehle padhna!
+00:00:56,440 --> 00:00:57,780
+strategy ki PDF chahiye? Andaaza
+
+29
+00:00:57,780 --> 00:00:59,320
+stop... pehle follow karo, phir
+
+30
+00:00:59,320 --> 00:01:00,960
+comment PDF.
